@@ -6,44 +6,32 @@
 
 ## 🧠 About Me
 
-CSE student at IIIT Vadodara.  
+CSE student @ IIIT Vadodara.  
 
-I build, break, rebuild — and occasionally ship.
-
-Not chasing titles.  
-Chasing skill.
+I build, break, rebuild - and occasionally ship.  
+More into solving than talking.
 
 ---
 
-## ⚙️ Stack (Short Version)
+## ⚙️ Stack 
 
-**Languages**  
-C++ • C • Python 
-
-**Learning / Using**  
-Node.js • Express • React  
-DSA • Problem Solving  
-Finance + Tech + ML
-
-If it involves logic, numbers, or optimization — I'm in.
+C++ • C • Python • MySql 
 
 ---
 
 ## 📉 GitHub Stats
 
-![stats](https://github-readme-stats.vercel.app/api?username=thejainamjain&show_icons=true)
+![stats](https://github-readme-stats.vercel.app/api?username=thejainamjain&show_icons=true&hide_border=true)
 
-![streak](https://streak-stats.demolab.com/?user=thejainamjain)
+![streak](https://streak-stats.demolab.com/?user=thejainamjain&hide_border=true)
 
 Yes, I code late night.  
 No, sleep schedule not found.
 
 ---
 
-## 🔍 Contact (If Necessary)
+## 🔍 Contact
 
-[LinkedIn](https://www.linkedin.com/in/jainam-jain-9351b42a9?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BsyS38whHS9e%2F0GdzPpT5Iw%3D%3D) • [Email](jainjainam2205@gmail.com) 
-
-DMs open for projects, ideas, or smart discussions.
-
+[LinkedIn](https://www.linkedin.com/in/jainam-jain-9351b42a9)  
+Email: jainjainam2205@gmail.com  
 
