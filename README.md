@@ -42,8 +42,7 @@ No, sleep schedule not found.
 
 ## 🔍 Contact (If Necessary)
 
-[LinkedIn](https://www.linkedin.com/in/jainam-jain-9351b42a9?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BsyS38whHS9e%2F0GdzPpT5Iw%3D%3D) 
-[Email](jainjainam2205@gmail.com) 
+[LinkedIn](https://www.linkedin.com/in/jainam-jain-9351b42a9?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BsyS38whHS9e%2F0GdzPpT5Iw%3D%3D) • [Email](jainjainam2205@gmail.com) 
 
 DMs open for projects, ideas, or smart discussions.
 
