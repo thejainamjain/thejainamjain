@@ -15,7 +15,7 @@ More into solving than talking.
 
 ## ⚙️ Stack 
 
-C++ • C • Python • MySql 
+C++ • C • Python • JavaScript • MySql 
 
 ---
 
