@@ -4,7 +4,7 @@ I debug life the same way I debug code: trial, error, repeat.
 
 ---
 
-## 🧠 About Me
+## About Me
 
 CSE student @ IIIT Vadodara.  
 
@@ -13,7 +13,7 @@ More into solving than talking.
 
 ---
 
-## ⚙️ Stack 
+## Stack 
 
 C++ • C • Python • JavaScript • MySql 
 
@@ -30,7 +30,7 @@ No, sleep schedule not found.
 
 ---
 
-## 🔍 Contact
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/jainam-jain-9351b42a9)  
 Email: jainjainam2205@gmail.com  
