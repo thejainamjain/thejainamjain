@@ -1,6 +1,6 @@
 # ⚡ Jainam Jain
 
-// I debug life the same way I debug code: trial, error, repeat.
+I debug life the same way I debug code: trial, error, repeat.
 
 ---
 
