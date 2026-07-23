@@ -1,7 +1,7 @@
 # Jainam Jain | Software Engineer 🚀
 
 ## About Me
-I'm a Computer Science undergraduate at IIIT Vadodara, currently working on LLM-powered infrastructure and AI security as a software engineering intern. My interests span backend systems, distributed architectures, and multi-agent AI security, alongside a strong interest in finance and markets — I've built production fintech-adjacent systems involving payments and transactions, and finished in the Top 10 of 400+ participants in my institute's virtual stock market competition. I enjoy the process of building, breaking, and rebuilding systems until they work reliably at scale.
+I'm a Computer Science undergraduate at IIIT Vadodara. My interests span backend systems, distributed architectures, and multi-agent AI security, alongside a strong interest in finance and markets. I've built production fintech-adjacent systems involving payments and transactions, and finished in the Top 10 of 400+ participants in my institute's virtual stock market competition. I enjoy the process of building, breaking, and rebuilding systems until they work reliably at scale.
 
 ## 🛠 Tech Stack
 
