@@ -31,7 +31,7 @@ I'm a Computer Science undergraduate at IIIT Vadodara. My interests span backend
 
 ## 💼 Experience
 
-**Software Engineering Intern — GetMeDesign** *(May – July 2026)*
+**Junior Software Engineer — GetMeDesign** *(May – July 2026)*
 
 ---
 
